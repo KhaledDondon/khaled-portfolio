@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Khaled Mohamed — مصمم جرافيك</title>
-<meta name="description" content="خالد محمد — مصمم جرافيك. هويات بصرية، بوسترات وأفيشات، فعاليات ومعارض، وموشن جرافيك.">
+<meta name="description" content="خالد محمد — مصمم جرافيك بخبرة 7 سنين في المطابع (أوت دور وإن دور) والدعاية والإعلان. هويات بصرية، بوسترات وأفيشات، فعاليات ومعارض، وموشن جرافيك.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -169,6 +169,16 @@ h2{font-weight:700;font-size:clamp(38px,5.4vw,72px);line-height:1.15;letter-spac
 .svc p{color:var(--mute);font-size:14.5px}
 .svc.wide{grid-column:span 2}
 
+/* experience */
+.xgrid{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:18px}
+.xstat{position:relative;padding:32px 28px 30px;border-radius:20px;overflow:hidden;border:1px solid rgba(255,90,31,.35);background:radial-gradient(90% 80% at 50% 110%,rgba(255,90,31,.35),transparent 70%),linear-gradient(180deg,#141414,#0a0a0b);display:flex;flex-direction:column;justify-content:flex-end;min-height:300px}
+.xstat b{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(90px,9vw,140px);line-height:.9;letter-spacing:-.05em;direction:ltr;display:block;text-align:start}
+.xstat b .o{text-shadow:0 0 30px rgba(255,90,31,.6)}
+.xstat .xl{display:block;font-size:22px;font-weight:700;margin-top:14px}
+.xstat small{display:block;color:#bdbdc2;font-size:14px;margin-top:6px;line-height:1.7}
+@media(max-width:980px){.xgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.xgrid{grid-template-columns:1fr}.xstat{min-height:0}}
+
 /* contact */
 .contact-card{position:relative;border-radius:30px;overflow:hidden;padding:100px 30px;text-align:center;border:1px solid var(--line);background:radial-gradient(70% 90% at 50% 120%,rgba(255,90,31,.45),transparent 70%),#0a0a0a}
 .contact-card h2{font-size:clamp(54px,8.5vw,120px);line-height:1.1}
@@ -252,13 +262,13 @@ html[lang="en"] .eyebrow,html[lang="en"] h2{letter-spacing:-.01em}
 
 <div class="topbar"><div class="wrap">
   <a href="https://wa.me/201060595961" target="_blank" rel="noopener"><span class="dot"></span><span data-en="Available for new projects — let's work together →">متاح لمشاريع جديدة — لنعمل معًا ←</span></a>
-  <span class="right" data-en="Visual identity · Posters · Events & exhibitions · Motion">هويات بصرية · بوسترات · فعاليات ومعارض · موشن</span>
+  <span class="right" data-en="7+ years · Print &amp; advertising · Visual identity · Posters · Motion">+7 سنين خبرة · مطابع ودعاية · هويات بصرية · بوسترات · موشن</span>
 </div></div>
 
 <nav><div class="wrap">
   <a href="#top" class="logo"><i>K</i>KHALED</a>
   <div class="links">
-    <a href="#work" data-en="Work">أعمالي</a><a href="#about" data-en="About">نبذة عني</a><a href="#services" data-en="Services">خدماتي</a><a href="#contact" data-en="Contact">تواصل</a>
+    <a href="#work" data-en="Work">أعمالي</a><a href="#about" data-en="About">نبذة عني</a><a href="#experience" data-en="Experience">خبرتي</a><a href="#services" data-en="Services">خدماتي</a><a href="#contact" data-en="Contact">تواصل</a>
   </div>
   <div class="nav-r"><div class="lang"><i></i><button data-l="ar">ع</button><button data-l="en">EN</button></div><a class="btn btn-o" href="#contact" data-en="Hire me">تواصل معي</a></div>
 </div></nav>
@@ -268,7 +278,7 @@ html[lang="en"] .eyebrow,html[lang="en"] h2{letter-spacing:-.01em}
   <div class="beam"></div><div class="beam b2"></div>
   <div class="glow"></div>
   <div class="wrap">
-    <span class="pill"><b class="en">2026</b> <span data-en="Graphic Designer">مصمم جرافيك</span></span>
+    <span class="pill"><b class="en">7+</b> <span data-en="Years of experience · Graphic Designer">سنين خبرة · مصمم جرافيك</span></span>
     <h1 class="kmtype" aria-label="Khaled Mohamed">
       <span class="kt-row kt-1" aria-hidden="true"><span class="kt-word"><span class="ch grad" style="--i:0">K</span><span class="ch grad" style="--i:1">H</span><span class="ch grad" style="--i:2">A</span><span class="ch grad" style="--i:3">L</span><span class="ch grad" style="--i:4">E</span><span class="ch grad" style="--i:5">D</span></span><span class="ch kt-sup" style="--i:6">©26</span></span>
       <span class="kt-row kt-2" aria-hidden="true"><span class="ch kt-note" style="--i:7">Graphic<br>Designer</span><span class="kt-word"><span class="ch chrome" style="--i:8;animation-delay:0s">M</span><span class="ch kt-o" style="--i:9"></span><span class="ch chrome" style="--i:10;animation-delay:.2s">H</span><span class="ch chrome" style="--i:11;animation-delay:.4s">A</span><span class="ch chrome" style="--i:12;animation-delay:.6s">M</span><span class="ch chrome" style="--i:13;animation-delay:.8s">E</span><span class="ch chrome" style="--i:14;animation-delay:1s">D</span></span></span>
@@ -334,8 +344,8 @@ html[lang="en"] .eyebrow,html[lang="en"] h2{letter-spacing:-.01em}
 </header>
 
 <div class="marquee"><div class="track">
-  <span data-en="Visual Identity<em>✦</em>Song Posters<em>✦</em>Events &amp; Exhibitions<em>✦</em>Creative Design<em>✦</em>Motion Graphics<em>✦</em>">الهويات البصرية<em>✦</em>بوسترات الأغاني<em>✦</em>الفعاليات والمعارض<em>✦</em>التصميمات الإبداعية<em>✦</em>موشن جرافيك<em>✦</em></span>
-  <span data-en="Visual Identity<em>✦</em>Song Posters<em>✦</em>Events &amp; Exhibitions<em>✦</em>Creative Design<em>✦</em>Motion Graphics<em>✦</em>">الهويات البصرية<em>✦</em>بوسترات الأغاني<em>✦</em>الفعاليات والمعارض<em>✦</em>التصميمات الإبداعية<em>✦</em>موشن جرافيك<em>✦</em></span>
+  <span data-en="Visual Identity<em>✦</em>Song Posters<em>✦</em>Print &amp; Advertising<em>✦</em>Events &amp; Exhibitions<em>✦</em>Creative Design<em>✦</em>Motion Graphics<em>✦</em>">الهويات البصرية<em>✦</em>بوسترات الأغاني<em>✦</em>المطبوعات والدعاية<em>✦</em>الفعاليات والمعارض<em>✦</em>التصميمات الإبداعية<em>✦</em>موشن جرافيك<em>✦</em></span>
+  <span data-en="Visual Identity<em>✦</em>Song Posters<em>✦</em>Print &amp; Advertising<em>✦</em>Events &amp; Exhibitions<em>✦</em>Creative Design<em>✦</em>Motion Graphics<em>✦</em>">الهويات البصرية<em>✦</em>بوسترات الأغاني<em>✦</em>المطبوعات والدعاية<em>✦</em>الفعاليات والمعارض<em>✦</em>التصميمات الإبداعية<em>✦</em>موشن جرافيك<em>✦</em></span>
 </div></div>
 
 <section id="work"><div class="wrap">
@@ -353,11 +363,25 @@ html[lang="en"] .eyebrow,html[lang="en"] h2{letter-spacing:-.01em}
     <div class="eyebrow" data-en="About">نبذة عني</div>
     <h2><span class="grad" data-en="Design that">تصميم</span> <span class="chrome" data-en="leaves a mark.">يترك أثرًا.</span></h2>
     <p data-en="I'm a graphic designer passionate about creativity and turning ideas into distinctive, impactful visual experiences.">أنا مصمم جرافيك شغوف بالإبداع وتحويل الأفكار إلى تجارب بصرية مميزة ومؤثرة.</p>
+    <p data-en="I have 7 years of experience in printing — both outdoor and indoor — and in advertising, so I always design with the final printed result in mind.">أمتلك خبرة 7 سنوات في مجال المطابع (الأوت دور والإن دور) ومجال الدعاية والإعلان، وهو ما يجعلني أصمم وعيني دائمًا على شكل التنفيذ النهائي.</p>
     <p data-en="I focus on visual identities, creative design, and events &amp; exhibitions — with close attention to the finest details, color harmony, and composition.">أهتم بتصميم الهويات البصرية، والتصميمات الإبداعية، والفعاليات والمعارض، مع التركيز على أدق التفاصيل وتناسق الألوان وتكوين العناصر.</p>
     <p data-en="I always aim to deliver innovative designs that combine creativity, quality, and professionalism, reflecting the identity of every project with a unique visual style.">أسعى دائمًا إلى تقديم تصميمات مبتكرة تجمع بين الإبداع والجودة والاحترافية، وتعكس هوية كل مشروع بأسلوب بصري فريد.</p>
     <div class="skills">
-      <span class="en">Photoshop</span><span class="en">Illustrator</span><span class="en">Premiere Pro</span><span class="en">After Effects</span>
+      <span class="en">Photoshop</span><span class="en">Illustrator</span><span class="en">Premiere Pro</span><span class="en">After Effects</span><span data-en="Print production">تجهيز ملفات الطباعة</span>
     </div>
+  </div>
+</div></section>
+
+<section id="experience" style="padding-top:40px"><div class="wrap">
+  <div class="head">
+    <div><div class="eyebrow" data-en="Experience">خبرتي</div><h2><span class="grad" data-en="Seven years in print">7 سنين في الطباعة</span> <span class="chrome" data-en="&amp; advertising.">والدعاية.</span></h2></div>
+    <p data-en="Years of working inside print shops taught me how a design actually gets printed — colors, sizes and materials.">سنين الشغل جوه المطابع خلّتني أصمم وأنا فاهم التصميم هيتطبع إزاي: الألوان، والمقاسات، والخامات.</p>
+  </div>
+  <div class="xgrid">
+    <div class="xstat reveal"><b><span class="chrome">7</span><span class="o">+</span></b><span class="xl" data-en="Years of experience">سنين خبرة</span><small data-en="Outdoor &amp; indoor printing, and advertising.">مطابع الأوت دور والإن دور، والدعاية والإعلان.</small></div>
+    <div class="svc reveal"><div class="ic en">01</div><h3 data-en="Outdoor printing">مطابع الأوت دور</h3><p data-en="Banners, flex, signage and large-format billboards — with print-ready files at the right size and resolution.">بانرات وفليكس ويافطات ولوحات إعلانية كبيرة، وتجهيز الملفات بالمقاس والدقة الصح للطباعة.</p></div>
+    <div class="svc reveal"><div class="ic en">02</div><h3 data-en="Indoor printing">مطابع الإن دور</h3><p data-en="Brochures, flyers, business cards, stickers and indoor print — with careful color and finishing.">بروشورات وفلايرز وكروت شخصية وستيكرات ومطبوعات داخلية، مع ضبط الألوان والتشطيب.</p></div>
+    <div class="svc reveal"><div class="ic en">03</div><h3 data-en="Advertising">الدعاية والإعلان</h3><p data-en="Ad campaigns and materials that deliver the brand's message — from the idea all the way to execution.">حملات ومواد إعلانية بتوصّل رسالة البراند، من الفكرة لحد التنفيذ.</p></div>
   </div>
 </div></section>
 
